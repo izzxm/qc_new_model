@@ -1,0 +1,4 @@
+torch1.8.1以上，需要在 timm/models/helpers.py 中修改 torch._six 的引用 
+string_classes = str
+int_classes = int
+import collections.abc as container_abcs

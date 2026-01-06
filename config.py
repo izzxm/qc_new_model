@@ -1,0 +1,1 @@
+NUM_THREAD = 24
